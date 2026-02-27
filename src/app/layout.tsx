@@ -6,9 +6,9 @@ import { AppFooter } from "@/components/AppFooter";
 import { AppHeader } from "@/components/AppHeader";
 import { Box } from "@mui/material";
 import { FavoritesProvider } from "@/context/FavoritesContext";
-import { Montserrat } from "next/font/google";
+import { Roboto } from "next/font/google";
 
-const montserrat = Montserrat({ subsets: ["latin"] });
+// const montserrat = Roboto({ subsets: ["latin"] });
 
 export default function RootLayout({
   children,
@@ -16,7 +16,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={montserrat.className}>
+    <html lang="en">
       <AppThemeProvider>
         <ThemeProvider>
           <FavoritesProvider>

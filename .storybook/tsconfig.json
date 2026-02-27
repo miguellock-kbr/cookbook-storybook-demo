@@ -1,0 +1,13 @@
+// .storybook/tsconfig.json
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": "..",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+    "types": ["node", "vite/client", "@storybook/nextjs-vite"],
+    "jsx": "react-jsx"
+  },
+  "include": ["../src/**/*", "./**/*"]
+}
